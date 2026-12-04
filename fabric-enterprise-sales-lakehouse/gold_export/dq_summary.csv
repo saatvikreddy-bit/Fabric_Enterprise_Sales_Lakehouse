@@ -1,0 +1,21 @@
+table_name,check_name,issue_count
+orders,Order dates reformatted (MM/DD/YYYY),7396
+order_lines,Sales != qty x price x (1-disc),3968
+purchase_orders,Open POs (no delivery yet),49865
+customers,Duplicate customer rows removed,300
+order_lines,Discount outliers (<0 or >1),3003
+order_lines,Negative quantity (returns),3936
+customers,Names with extra whitespace,455
+vendors,Duplicate vendor rows removed,10
+customers,Country values standardised,3195
+order_lines,Null profit (estimated),20061
+orders,Ship date before order date,784
+purchase_orders,Orphan product_id,0
+purchase_orders,Orphan vendor_id,1419
+products,Category casing fixed,107
+order_lines,Orphan product_id,6101
+products,Missing unit cost,101
+orders,Orphan customer_id,1199
+orders,Missing ship date,2983
+customers,Missing email,424
+orders,Missing region,2282
